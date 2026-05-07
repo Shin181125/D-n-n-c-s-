@@ -1,0 +1,22 @@
+# Virtual Environments
+venv*/
+venv_*/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Project Data and Models
+data/
+outputs/
+uploads/
+cuda_dlls/
+*.h5
+*.hdf5
+*.keras
+
+# IDEs
+.vscode/
+.idea/

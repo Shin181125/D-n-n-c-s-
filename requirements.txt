@@ -1,0 +1,23 @@
+# Pneumonia Detection — Requirements
+# Based on: "A pneumonia detection system based on MobileNetv2 network and model callback"
+#
+# Cài đặt:
+#   pip install -r requirements.txt
+
+# ─── Kaggle API ──────────────────────────────────────────
+kaggle>=1.5.0             # Tải dataset tự động (dùng bởi setup_data.py)
+
+# ─── Deep Learning ───────────────────────────────────────
+tensorflow>=2.12.0        # Core framework: model, layers, callbacks
+
+# ─── Data & Math ─────────────────────────────────────────
+numpy>=1.23.0             # Array operations
+Pillow>=9.0.0             # Image I/O (dùng bởi tf.keras image utils)
+
+# ─── Machine Learning Utilities ──────────────────────────
+scikit-learn>=1.2.0       # compute_class_weight, classification_report,
+                          # confusion_matrix
+
+# ─── Visualization ───────────────────────────────────────
+matplotlib>=3.6.0         # Training curves, sample images
+seaborn>=0.12.0           # Confusion matrix heatmap
